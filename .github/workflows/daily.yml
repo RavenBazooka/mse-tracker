@@ -28,6 +28,17 @@ jobs:
 
       - run: pip install requests beautifulsoup4 pandas
 
+      - name: Холболтын шалгалт
+        run: |
+          python -c "
+          import mse_scraper as m
+          try:
+              t=m.fetch('/securities/563/tab/tradeinfo', use_cache=False)
+              print('OK', len(t), 'өгөгдөлтэй:', 'data-trading-histories' in t)
+          except Exception as e:
+              print('АЛДАА:', type(e).__name__, e)
+          "
+
       - name: Өгөгдөл татаж, хуудсыг шинэчлэх
         run: python update.py
 
@@ -51,3 +62,19 @@ jobs:
         with:
           path: docs
       - uses: actions/deploy-pages@v4
+
+      # Хуудас нийтлэгдсэний дараа явна. Өгөгдөл хоцорвол ажиллагаа улаан болно.
+      - name: Шинэлэг байдлын шалгалт
+        run: |
+          python -c "
+          import json, sys
+          from datetime import datetime, timedelta, timezone
+          import numpy as np
+          asof = json.load(open('docs/state.json', encoding='utf-8'))['asof']
+          today = datetime.now(timezone(timedelta(hours=8))).date()
+          late = int(np.busday_count(asof, today))
+          print('Сүүлийн үнэ:', asof, '· хоцролт (ажлын өдөр):', late)
+          if late > 3:
+              print(f'::error::Үнийн өгөгдөл {late} ажлын өдөр хоцорсон (сүүлийнх нь {asof})')
+              sys.exit(1)
+          "

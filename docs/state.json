@@ -1,6 +1,6 @@
 {
   "asof": "2026-11-25",
-  "updated": "2026-12-19 05:58",
+  "updated": "2026-12-21 13:04",
   "note": "Дүнгүүд масштаблагдсан. Хувь хэмжээ, ханш бодит.",
   "monthly_budget": 45676.0,
   "positions": {
@@ -8,16 +8,16 @@
       "shares": 36.54,
       "price": 2087.0,
       "value": 76260.65,
-      "weight": 17.33,
+      "weight": 15.15,
       "target": 12.5,
       "yield": 10.25,
       "med_turnover": 157900297.0
     },
     "GLMT": {
-      "shares": 9.5,
+      "shares": 20.22,
       "price": 1261.0,
-      "value": 11980.26,
-      "weight": 2.72,
+      "value": 25496.41,
+      "weight": 5.07,
       "target": 12.5,
       "yield": 6.34,
       "med_turnover": 45191943.5
@@ -26,7 +26,7 @@
       "shares": 75.52,
       "price": 1074.0,
       "value": 81105.9,
-      "weight": 18.43,
+      "weight": 16.11,
       "target": 12.5,
       "yield": 13.5,
       "med_turnover": 45239671.5
@@ -35,34 +35,34 @@
       "shares": 150.43,
       "price": 514.47,
       "value": 77389.77,
-      "weight": 17.59,
+      "weight": 15.38,
       "target": 12.5,
       "yield": 11.66,
       "med_turnover": 16052018.41
     },
     "LEND": {
-      "shares": 0.0,
+      "shares": 215.1,
       "price": 166.0,
-      "value": 0.0,
-      "weight": 0.0,
+      "value": 35707.2,
+      "weight": 7.09,
       "target": 12.5,
       "yield": 9.94,
       "med_turnover": 7091201.33
     },
     "SUU": {
-      "shares": 19.85,
+      "shares": 43.0,
       "price": 608.74,
-      "value": 12085.8,
-      "weight": 2.75,
+      "value": 26173.57,
+      "weight": 5.2,
       "target": 12.5,
-      "yield": 1.36,
+      "yield": 2.19,
       "med_turnover": 3991229.88
     },
     "TUM": {
       "shares": 27.41,
       "price": 470.0,
       "value": 12880.63,
-      "weight": 2.93,
+      "weight": 2.56,
       "target": 12.5,
       "yield": 4.47,
       "med_turnover": 9445911.36
@@ -71,7 +71,7 @@
       "shares": 255.79,
       "price": 401.38,
       "value": 102667.22,
-      "weight": 23.33,
+      "weight": 20.4,
       "target": 12.5,
       "yield": 10.82,
       "med_turnover": 39256958.22
@@ -80,7 +80,7 @@
       "shares": 171.38,
       "price": 282.0,
       "value": 48328.14,
-      "weight": 10.98,
+      "weight": 9.6,
       "target": 0.0,
       "yield": 0,
       "med_turnover": 3489275.79
@@ -89,7 +89,7 @@
       "shares": 60.9,
       "price": 284.13,
       "value": 17303.89,
-      "weight": 3.93,
+      "weight": 3.44,
       "target": 0.0,
       "yield": 0,
       "med_turnover": 2445215.34
@@ -115,24 +115,24 @@
   },
   "buys": [
     {
-      "symbol": "LEND",
-      "amount": 17370.53,
-      "price": 166.0,
-      "shares": 104,
-      "limit": 167.66,
+      "symbol": "TUM",
+      "amount": 17839.83,
+      "price": 470.0,
+      "shares": 37,
+      "limit": 474.7,
       "thin": false
     },
     {
       "symbol": "GLMT",
-      "amount": 13939.47,
+      "amount": 13798.17,
       "price": 1261.0,
-      "shares": 11,
+      "shares": 10,
       "limit": 1273.61,
       "thin": false
     },
     {
       "symbol": "SUU",
-      "amount": 13909.24,
+      "amount": 13581.24,
       "price": 608.74,
       "shares": 22,
       "limit": 614.83,
@@ -142,7 +142,7 @@
   "alerts": [
     "CUMN: цэвэр ашиг жилийн өмнөхөөс -100% буурсан.",
     "GLMT: цэвэр ашиг жилийн өмнөхөөс -38% буурсан.",
-    "Өгөгдөл 24 хоногийн өмнөх байна. Татагч ажиллаж байгаа эсэхийг шалга."
+    "Өгөгдөл 26 хоногийн өмнөх байна. Татагч ажиллаж байгаа эсэхийг шалга."
   ],
   "financials": [
     {
@@ -322,15 +322,15 @@
     }
   ],
   "performance": {
-    "invested": 443991.91,
-    "value": 559592.4,
-    "dividends": 48954.2,
-    "fees": 4395.96,
-    "xirr": 0.2907,
-    "xirr_price_only": 0.1947,
-    "benchmark_value": 586948.76,
-    "benchmark_xirr": 0.2381,
+    "invested": 506962.48,
+    "value": 622903.52,
+    "dividends": 54693.54,
+    "fees": 5019.43,
+    "xirr": 0.2993,
+    "xirr_price_only": 0.1941,
+    "benchmark_value": 650279.36,
+    "benchmark_xirr": 0.2373,
     "first_trade": "2025-03-11",
-    "n_trades": 32
+    "n_trades": 36
   }
 }
